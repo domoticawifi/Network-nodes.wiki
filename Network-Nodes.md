@@ -1,4 +1,4 @@
-# Network-Nodes
+<img src="https://github.com/domoticawifi/Network-nodes/blob/master/img/Loghi/NetworkNodesLogo.png"/>
 
 ### Di Pietro Rignanese & Andrea Polenta
 ___________________________________________
