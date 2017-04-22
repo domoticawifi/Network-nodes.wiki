@@ -4,7 +4,7 @@ Benvenuto sulla guida, di Pietro Rignanese e Andrea Polenta, per la progettazion
 
 
 
-
+Dettagli e altro: https://github.com/domoticawifi/Network-nodes
 
 
 
